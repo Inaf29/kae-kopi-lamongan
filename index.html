@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kae Kopi — Specialty Coffee & Bistro. Handcrafted coffee, artisanal bites, and a warm cozy space." />
+  <title>Kae Kopi — Specialty Coffee & Bistro</title>
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 1. TOP NAVIGATION BAR -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="brand-logo" aria-label="Kae Kopi Home">
+        <svg class="icon-svg brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66l.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z" />
+        </svg>
+        <span class="brand-name">Kae Kopi</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#signature" class="nav-link">Signature</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm" aria-label="Buka Reservasi dan Order WhatsApp">
+          <span>Reservasi / Order</span>
+          <span class="cart-badge" id="navCartCount" hidden>0</span>
+          <span aria-hidden="true">→</span>
+        </button>
+
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu Navigasi" aria-expanded="false">
+          <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION (SPLIT GRADIENT & ATMOSPHERIC PHOTO) -->
+    <section class="hero" id="home">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="image.png"
+          alt="Suasana hangat kafe Kae Kopi dengan cahaya pagi, kursi kayu, dan tanaman hijau"
+          class="hero-bg-img"
+        />
+        <div class="hero-gradient-overlay"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="eyebrow">SPECIALTY COFFEE & BISTRO</span>
+          <h1 class="hero-title">Kae Kopi</h1>
+          <div class="accent-rule" aria-hidden="true"></div>
+          <p class="hero-subtitle">
+            “Handcrafted coffee, artisanal bites, and a warm cozy space.”
+          </p>
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn btn-primary">
+              View Menu <span aria-hidden="true">→</span>
+            </a>
+            <a href="#about" class="btn btn-outline">Our Story</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 4-COLUMN HIGHLIGHT STRIP -->
+    <section class="highlight-strip" aria-label="Keunggulan Kae Kopi">
+      <div class="container">
+        <div class="highlight-grid">
+          <div class="highlight-item">
+            <svg class="icon-svg highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+              <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+              <line x1="6" y1="2" x2="6" y2="4" />
+              <line x1="10" y1="2" x2="10" y2="4" />
+              <line x1="14" y1="2" x2="14" y2="4" />
+            </svg>
+            <span class="highlight-label">Curated Menu</span>
+          </div>
+
+          <div class="highlight-item">
+            <svg class="icon-svg highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+            </svg>
+            <span class="highlight-label">Fresh Ingredients</span>
+          </div>
+
+          <div class="highlight-item">
+            <svg class="icon-svg highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 13.87A4 4 0 0 1 7.41 6a5.11 5.11 0 0 1 1.05-1.54 5 5 0 0 1 7.08 0A5.11 5.11 0 0 1 16.59 6 4 4 0 0 1 18 13.87V21H6Z" />
+              <line x1="6" y1="17" x2="18" y2="17" />
+            </svg>
+            <span class="highlight-label">Signature Creations</span>
+          </div>
+
+          <div class="highlight-item">
+            <svg class="icon-svg highlight-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 22h8" />
+              <path d="M7 10h10" />
+              <path d="M12 15v7" />
+              <path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z" />
+            </svg>
+            <span class="highlight-label">Cozy Vibes</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SIGNATURE HIGHLIGHTS SECTION -->
+    <section class="section signature-section" id="signature">
+      <div class="container signature-grid">
+        <!-- Kolom Kiri: Arch-Top Photo -->
+        <div class="signature-arch-wrap">
+          <div class="arch-frame">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80"
+              alt="Sudut meja kafe Kae Kopi dengan sajian kopi artisan"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <!-- Kolom Kanan: Header + Carousel 3 Kartu -->
+        <div class="signature-content">
+          <div class="signature-header">
+            <div>
+              <span class="eyebrow">BARISTA’S SELECTION</span>
+              <h2 class="section-title">Signature <em>Favorites</em></h2>
+            </div>
+
+            <div class="carousel-controls" aria-label="Navigasi Menu Unggulan">
+              <button type="button" class="circle-btn" id="sigPrevBtn" aria-label="Menu unggulan sebelumnya">
+                ←
+              </button>
+              <button type="button" class="circle-btn" id="sigNextBtn" aria-label="Menu unggulan berikutnya">
+                →
+              </button>
+            </div>
+          </div>
+
+          <div class="signature-cards" id="signatureCards" aria-live="polite">
+            <!-- Dirender dinamis oleh script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. INTERACTIVE FULL MENU SECTION -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="menu-header">
+          <span class="eyebrow">ARTISANAL SELECTIONS</span>
+          <h2 class="section-title">Daftar Menu <em>Kae Kopi</em></h2>
+          <p class="menu-lead">
+            Klik harga menu untuk menambahkan langsung ke ringkasan pesanan WhatsApp Anda.
+          </p>
+        </div>
+
+        <!-- Search & Filter Controls -->
+        <div class="menu-controls">
+          <div class="search-box">
+            <svg class="icon-svg search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="menuSearchInput"
+              class="search-input"
+              placeholder="Cari kopi, teh, pasta, rice bowl, pastry..."
+              aria-label="Cari nama menu"
+            />
+            <button type="button" class="search-clear" id="clearSearchBtn" aria-label="Hapus pencarian" hidden>×</button>
+          </div>
+
+          <div class="category-tabs" id="categoryTabs" role="tablist" aria-label="Filter Kategori Menu">
+            <!-- Tabs dirender dinamis oleh script.js -->
+          </div>
+        </div>
+
+        <!-- Menu Catalog Grid -->
+        <div class="menu-catalog" id="menuCatalog">
+          <!-- Daftar kategori & item menu dirender dinamis oleh script.js -->
+        </div>
+
+        <div class="menu-empty" id="menuEmptyState" hidden>
+          <p>Menu tidak ditemukan untuk kata kunci tersebut.</p>
+          <button type="button" class="btn btn-outline btn-sm" id="resetFilterBtn">Tampilkan Semua Menu</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EDITORIAL EXPERIENCE BANNER -->
+    <section class="section experience-section" id="about">
+      <div class="container">
+        <div class="experience-banner">
+          <div class="experience-text-col">
+            <span class="eyebrow eyebrow-light">A COFFEE EXPERIENCE</span>
+            <div class="accent-rule accent-rule-light" aria-hidden="true"></div>
+            <blockquote class="experience-quote">
+              “Good Coffee, Warm Company.”
+            </blockquote>
+            <p class="experience-desc">
+              Setiap cangkir diseduh dengan biji pilihan dan kehangatan ruang bistro bergaya Mediterania—tempat terbaik untuk bekerja santai, berbagi cerita, dan menikmati sajian rumahan.
+            </p>
+            <button type="button" class="btn btn-cream" id="bannerReserveBtn">
+              Reservasi Meja <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="experience-media-col">
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80"
+              alt="Secangkir latte art hangat dan croissant renyah di atas meja marmer dengan cahaya pagi"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MINIMALIST FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo">
+            <svg class="icon-svg brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66l.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z" />
+            </svg>
+            <span class="brand-name">Kae Kopi</span>
+          </a>
+          <p class="footer-tagline">
+            Specialty Coffee & Artisan Bistro. Seduhan hangat untuk setiap jeda harian Anda.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Lokasi Kafe</h3>
+          <p>Jl. Basuki Rahmat No.156</p>
+          <p>Lamongan, Jawa Timur 62215</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Terhubung</h3>
+          <ul class="footer-links">
+            <li>
+              <a href="https://wa.me/6281234567890?text=Halo%20Kae%20Kopi%2C%20saya%20ingin%20bertanya%20mengenai%20reservasi%20%2F%20menu." target="_blank" rel="noopener noreferrer">
+                WhatsApp 
+              </a>
+            </li>
+            <li>
+              <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                Instagram 
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="currentYear">2026</span> <a href="https://www.instagram.com/inaf_29/">inaf_29</a></p>
+        <p class="footer-note">Crafted with warmth & specialty beans.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING CART PILL (Muncul saat ada item dipilih) -->
+  <button type="button" class="floating-cart-pill" id="floatingCartBtn" hidden aria-label="Lihat ringkasan pesanan">
+    <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+      <path d="M3 6h18" />
+      <path d="M16 10a4 4 0 0 1-8 0" />
+    </svg>
+    <span id="floatingCartSummary">1 Item • 20K</span>
+    <span aria-hidden="true">→</span>
+  </button>
+
+  <!-- SLIDE-OVER DRAWER: WHATSAPP ORDER & RESERVASI -->
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="drawer" id="orderDrawer" aria-hidden="true" aria-labelledby="drawerTitle">
+    <div class="drawer-header">
+      <div>
+        <span class="eyebrow">KAE KOPI CONCIERGE</span>
+        <h2 class="drawer-title" id="drawerTitle">Order & <em>Reservasi</em></h2>
+      </div>
+      <button type="button" class="circle-btn" id="closeDrawerBtn" aria-label="Tutup panel">×</button>
+    </div>
+
+    <div class="drawer-tabs" role="tablist">
+      <button type="button" class="drawer-tab active" data-drawer-tab="order" role="tab" aria-selected="true">
+        Ringkasan Order (<span id="drawerTabCount">0</span>)
+      </button>
+      <button type="button" class="drawer-tab" data-drawer-tab="reservation" role="tab" aria-selected="false">
+        Reservasi Meja
+      </button>
+    </div>
+
+    <!-- Tab 1: Order Menu -->
+    <div class="drawer-panel" id="panelOrder">
+      <div class="cart-list" id="cartList">
+        <!-- Item pesanan dirender dinamis -->
+      </div>
+
+      <div class="cart-empty" id="cartEmpty">
+        <p>Belum ada menu dipilih.</p>
+        <p class="text-muted">Klik harga menu pada katalog untuk menambahkannya ke pesanan WhatsApp Anda.</p>
+      </div>
+
+      <form class="drawer-form" id="orderForm">
+        <div class="cart-total-row" id="cartTotalRow" hidden>
+          <span>Estimasi Total</span>
+          <strong id="cartTotalPrice">0K</strong>
+        </div>
+
+        <div class="form-group">
+          <label for="orderCustomerName">Nama Pemesan</label>
+          <input type="text" id="orderCustomerName" placeholder="Contoh: Raka" required />
+        </div>
+
+        <div class="form-group">
+          <label for="orderType">Tipe Pesanan</label>
+          <select id="orderType">
+            <option value="Dine-In">Dine-In (Makan di Tempat)</option>
+            <option value="Takeaway / Pick-up">Takeaway / Pick-up</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="orderNotes">Catatan Tambahan (Opsional)</label>
+          <input type="text" id="orderNotes" placeholder="Less sugar, extra ice, dll." />
+        </div>
+
+        <div class="drawer-actions">
+          <button type="submit" class="btn btn-primary btn-block" id="sendOrderWaBtn">
+            Kirim Pesanan via WhatsApp →
+          </button>
+          <button type="button" class="btn btn-outline btn-block btn-sm" id="clearCartBtn" hidden>
+            Kosongkan Pilihan
+          </button>
+        </div>
+      </form>
+    </div>
+
+    <!-- Tab 2: Reservasi Meja -->
+    <div class="drawer-panel" id="panelReservation" hidden>
+      <form class="drawer-form" id="reservationForm">
+        <div class="form-group">
+          <label for="resName">Nama Lengkap</label>
+          <input type="text" id="resName" placeholder="Nama Anda" required />
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="resDate">Tanggal</label>
+            <input type="date" id="resDate" required />
+          </div>
+          <div class="form-group">
+            <label for="resTime">Jam Kedatangan</label>
+            <input type="time" id="resTime" value="16:00" required />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label for="resGuests">Jumlah Tamu</label>
+            <input type="number" id="resGuests" min="1" max="30" value="2" required />
+          </div>
+          <div class="form-group">
+            <label for="resArea">Area Pilihan</label>
+            <select id="resArea">
+              <option value="Indoor (AC)">Indoor (AC)</option>
+              <option value="Semi-Outdoor Terrace">Semi-Outdoor Terrace</option>
+              <option value="Sudut Santai / Bebas">Sudut Santai / Bebas</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="resNotes">Catatan Khusus (Opsional)</label>
+          <input type="text" id="resNotes" placeholder="Meja dekat colokan, acara kecil, dll." />
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">
+          Reservasi via WhatsApp →
+        </button>
+      </form>
+    </div>
+  </aside>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
